@@ -8,3 +8,6 @@ Welcome to the jonatan-jump wiki!
 burger icons:
 1. https://www.flaticon.com/free-icon/burger_1046784
 2. https://www.flaticon.com/free-icon/burger_1046787
+
+android iconns
+1. https://www.flaticon.com/packs/android-collection-outline
