@@ -4,3 +4,7 @@ Welcome to the jonatan-jump wiki!
 
 * Assets:  
  [post your links here](https://github.com/dhabensky/jonatan-jump/wiki/Home/_edit)
+
+burger icons:
+1. https://www.flaticon.com/free-icon/burger_1046784
+2. https://www.flaticon.com/free-icon/burger_1046787
