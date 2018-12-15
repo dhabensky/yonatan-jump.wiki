@@ -12,8 +12,5 @@ burger icons:
 android iconns
 1. https://www.flaticon.com/packs/android-collection-outline
 
-house
-1. https://www.flaticon.com/free-icon/cityscape_189060
-1. https://www.flaticon.com/free-icon/office_129524
-3. https://www.flaticon.com/free-icon/hotels_1243419
-4. https://www.flaticon.com/free-icon/city_1245629
+фон
+1. https://www.freepik.com/free-vector/flat-urban-landscape-with-office-buildings_2934355.htm
